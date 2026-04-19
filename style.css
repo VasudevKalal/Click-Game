@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+#count {
+    font-size: 30px;
+    color: green;
+}
+
+#time {
+    font-size: 20px;
+    color: red;
+}
+
+#result {
+    font-size: 22px;
+    color: purple;
+}
